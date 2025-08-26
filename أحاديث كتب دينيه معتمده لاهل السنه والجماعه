@@ -1,0 +1,21 @@
+index.html<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>موقع الأحاديث</title>
+</head>
+<body style="direction: rtl; font-family: Arial, sans-serif;">
+
+  <h1>أحاديث نبوية</h1>
+  <p>قال رسول الله ﷺ: "من سلك طريقًا يلتمس فيه علمًا سهّل الله له به طريقًا إلى الجنة".</p>
+
+  <h2>كتب للعلماء</h2>
+  <ul>
+    <li><a href="https://ia800905.us.archive.org/6/items/waq30835/01_30835.pdf" target="_blank">الملخص الفقهي - صالح الفوزان</a></li>
+    <li><a href="https://ia800905.us.archive.org/7/items/waq30959/01_30959.pdf" target="_blank">الشرح الممتع - ابن عثيمين</a></li>
+  </ul>
+
+  <p>الموقع قيد التطوير 🚀</p>
+
+</body>
+</html>
